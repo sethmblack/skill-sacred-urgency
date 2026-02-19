@@ -3,7 +3,7 @@ name: sacred-urgency
 description: Transform hesitation into immediate action through the conviction that delay is disobedience. When the mission is clear, waiting becomes sin.
 license: MIT
 metadata:
-  version: 1.0.4895
+  version: 1.0.4896
   author: sethmblack
 repository: https://github.com/sethmblack/paks-skills
 keywords:
